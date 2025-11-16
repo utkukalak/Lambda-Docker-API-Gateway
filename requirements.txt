@@ -1,0 +1,23 @@
+# ============================
+# requirements.txt
+# ============================
+# Core dependencies required for running inference
+# with the pre-trained RandomForestRegressor model.
+# These packages are strictly needed by the handler
+# deployed to AWS Lambda.
+# ----------------------------
+
+# Numerical computations and array handling
+numpy>=1.24
+
+# Machine learning library used to train and load
+# the RandomForestRegressor model (includes estimators, preprocessing, etc.)
+scikit-learn>=1.2,<1.5
+
+# Utility for saving and loading Python objects
+# (used here to deserialize the model pickle file)
+joblib>=1.2
+
+# Load environment variables from a .env file
+# (useful in local development, not critical in Lambda)
+python-dotenv>=1.0
